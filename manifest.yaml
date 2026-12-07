@@ -2,7 +2,7 @@ version: v1alpha1
 metadata:
   name: criu
   version: "@CRIU_VERSION@"
-  author: checkpoint-controller
+  author: talos-criu-extension
   description: |
     CRIU (Checkpoint/Restore In Userspace) binary at /usr/local/bin/criu,
     self-contained (bundled musl loader and shared libraries), used by runc

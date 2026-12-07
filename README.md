@@ -53,8 +53,7 @@ For arm64 nodes, add `--platform linux/arm64`. The loader glob handles
 
 Image Factory only accepts official extensions, so build an installer with
 `imager`. **Include every extension the nodes already run**, because the
-installer replaces the whole extension set. On sirk that is crun and
-kata-containers. Get their exact image refs with:
+installer replaces the whole extension set. Get their exact image refs with:
 
 ```sh
 talosctl -n <node> get extensions -o yaml   # or check the schematic you used
